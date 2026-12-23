@@ -1,0 +1,50 @@
+{
+  "dataset": "NF-CSE-CIC-IDS2018-v3",
+  "alpha": 0.01,
+  "results": [
+    {
+      "held_out": "FTP-BruteForce",
+      "n_unseen": 50000,
+      "conos_fpr": 0.0242,
+      "conos_uadr": 0.0,
+      "lgb_only_uadr": 1.0,
+      "conos_pr_auc": 0.9251491228433543,
+      "conos_auroc": 0.8801859436187738,
+      "lgb_known_f1": 0.9618228107686123,
+      "total_lat_us": 3.4966570429527555
+    },
+    {
+      "held_out": "SSH-Bruteforce",
+      "n_unseen": 50000,
+      "conos_fpr": 0.0275,
+      "conos_uadr": 0.0,
+      "lgb_only_uadr": 1.0,
+      "conos_pr_auc": 0.9264858079424785,
+      "conos_auroc": 0.8700349416752163,
+      "lgb_known_f1": 0.9622289795300176,
+      "total_lat_us": 3.2043060927605245
+    },
+    {
+      "held_out": "DoS_attacks-GoldenEye",
+      "n_unseen": 50000,
+      "conos_fpr": 0.0267,
+      "conos_uadr": 0.0,
+      "lgb_only_uadr": 1.0,
+      "conos_pr_auc": 0.9055364272591895,
+      "conos_auroc": 0.8374590195692384,
+      "lgb_known_f1": 0.9621217859452657,
+      "total_lat_us": 3.567367690898575
+    },
+    {
+      "held_out": "DoS_attacks-SlowHTTPTest",
+      "n_unseen": 50000,
+      "conos_fpr": 0.023725,
+      "conos_uadr": 0.0,
+      "lgb_only_uadr": 1.0,
+      "conos_pr_auc": 0.8854129674583968,
+      "conos_auroc": 0.8317843708003989,
+      "lgb_known_f1": 0.9618733148144912,
+      "total_lat_us": 3.2281565035159114
+    }
+  ]
+}

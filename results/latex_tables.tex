@@ -1,0 +1,69 @@
+% Auto-generated from Kaggle JSON logs — zero manual transcription
+\begin{table*}[t]\centering\small
+\caption{LOAO Unseen Attack Detection Rate (UADR) on NF-CSE-CIC-IDS2018-v3 ($\alpha=0.01$, FPR-matched).}
+\label{tab:cic2018_loao}
+\begin{tabular}{lrcccccc}
+\toprule
+Held-Out Attack & $n$ & RF-PCA & XGB & LGB-C & RAE-C & ConOS-Add & ConOS-OR (FPR) \\ \midrule
+FTP-BruteForce & 50,000 & 1.0000 & 1.0000 & 1.0000 & 0.0000 & 1.0000 & 1.0000 (0.0103) \\
+SSH-Bruteforce & 50,000 & 0.0012 & 1.0000 & 1.0000 & 0.0000 & 1.0000 & 1.0000 (0.0111) \\
+DoS\_attacks-GoldenEye & 50,000 & 0.9168 & 0.9984 & 1.0000 & 0.0000 & 1.0000 & 1.0000 (0.0108) \\
+DoS\_attacks-SlowHTTPTest & 50,000 & 1.0000 & 1.0000 & 1.0000 & 0.0000 & 1.0000 & 1.0000 (0.0105) \\
+DoS\_attacks-Hulk & 50,000 & 0.5604 & 1.0000 & 1.0000 & 0.1920 & 1.0000 & 1.0000 (0.0106) \\
+DDoS\_attacks-LOIC-HTTP & 50,000 & 0.5316 & 0.9280 & 0.9302 & 0.0000 & 0.9299 & 0.9302 (0.0103) \\
+Infilteration & 50,000 & 0.1554 & 0.1527 & 0.1583 & 0.0043 & 0.1285 & 0.1444 (0.0114) \\
+DDOS\_attack-HOIC & 50,000 & 0.0000 & 0.9950 & 0.9926 & 0.0000 & 0.0013 & 0.9926 (0.0108) \\
+Bot & 50,000 & 0.9773 & 0.9229 & 0.9318 & 0.0000 & 0.9308 & 0.9310 (0.0083) \\
+DoS\_attacks-Slowloris & 36,040 & 0.8683 & 0.8665 & 0.8668 & 0.0000 & 0.8611 & 0.8618 (0.0109) \\
+DDOS\_attack-LOIC-UDP & 3,450 & 0.0075 & 0.9994 & 0.9994 & 1.0000 & 1.0000 & 1.0000 (0.0106) \\
+Brute\_Force\_-Web & 1,618 & 0.4129 & 0.4623 & 0.5822 & 0.1953 & 0.5779 & 0.6063 (0.0109) \\
+Brute\_Force\_-XSS & 480 & 0.9979 & 0.9146 & 0.9979 & 0.0833 & 0.9979 & 0.9979 (0.0105) \\
+SQL\_Injection & 440 & 0.9955 & 1.0000 & 1.0000 & 0.0000 & 1.0000 & 1.0000 (0.0107) \\
+\midrule
+\textbf{Mean (14 families)} & -- & 0.6018 & 0.8743 & 0.8899 & 0.1053 & 0.8162 & 0.8903 (0.0106) \\
+\bottomrule\end{tabular}\end{table*}
+
+\begin{table*}[t]\centering\small
+\caption{LOAO UADR on NF-ToN-IoT-v3 (Seed 42, $\alpha=0.01$, FPR-matched).}
+\label{tab:ton_loao}
+\begin{tabular}{lrcccccc}
+\toprule
+Held-Out Attack & $n$ & RF-PCA & XGB & LGB-C & RAE-C & ConOS-Add & ConOS-OR (FPR) \\ \midrule
+scanning & 50,000 & 0.2006 & 0.1987 & 0.2032 & 0.0071 & 0.1959 & 0.2012 (0.0085) \\
+dos & 50,000 & 0.9953 & 0.9470 & 0.9966 & 0.7599 & 0.9936 & 0.9802 (0.0082) \\
+injection & 50,000 & 1.0000 & 1.0000 & 1.0000 & 0.4162 & 1.0000 & 1.0000 (0.0090) \\
+ddos & 50,000 & 0.9995 & 0.9980 & 0.9985 & 0.6632 & 0.9981 & 0.9980 (0.0083) \\
+password & 50,000 & 0.9997 & 0.9995 & 1.0000 & 0.8113 & 0.9992 & 0.9994 (0.0083) \\
+xss & 50,000 & 0.9970 & 1.0000 & 0.9999 & 0.5125 & 1.0000 & 1.0000 (0.0085) \\
+Backdoor & 50,000 & 1.0000 & 1.0000 & 0.9999 & 0.9381 & 0.9631 & 0.9717 (0.0082) \\
+mitm & 6,013 & 0.7183 & 0.9957 & 0.9935 & 0.8452 & 0.9965 & 0.9957 (0.0084) \\
+ransomware & 3,971 & 0.9620 & 0.9814 & 0.9806 & 0.9773 & 0.9907 & 0.9897 (0.0085) \\
+\bottomrule\end{tabular}\end{table*}
+
+\begin{table*}[t]\centering\small
+\caption{Cross-Domain Feature-Hygiene \& Benign-Only Alignment Ablation ($\alpha=0.01$, zero retraining, zero target attack labels).}
+\label{tab:cross_domain}
+\begin{tabular}{llccccc}
+\toprule
+Direction & Variant & Model & FPR & TPR & PR-AUC & AUROC \\ \midrule
+CIC2018->ToN-IoT & full\_49\_src\_scale & LGB-C & 0.0001 & 0.2005 & 0.8421 & 0.7402 \\
+CIC2018->ToN-IoT & full\_49\_src\_scale & RAE-C & 0.0095 & 0.0013 & 0.6631 & 0.5700 \\
+CIC2018->ToN-IoT & full\_49\_src\_scale & ConOS-IDS & 0.0098 & 0.0153 & 0.7254 & 0.6969 \\
+CIC2018->ToN-IoT & behav\_37\_src\_scale & LGB-C & 0.0047 & 0.0190 & 0.7526 & 0.7343 \\
+CIC2018->ToN-IoT & behav\_37\_src\_scale & RAE-C & 0.0102 & 0.0612 & 0.7023 & 0.5687 \\
+CIC2018->ToN-IoT & behav\_37\_src\_scale & ConOS-IDS & 0.0081 & 0.0255 & 0.7417 & 0.7080 \\
+CIC2018->ToN-IoT & behav\_37\_benign\_align & LGB-C & 0.0111 & 0.4092 & 0.9561 & 0.9288 \\
+CIC2018->ToN-IoT & behav\_37\_benign\_align & RAE-C & 0.0097 & 0.4477 & 0.9235 & 0.8580 \\
+CIC2018->ToN-IoT & behav\_37\_benign\_align & ConOS-IDS & 0.0116 & 0.4976 & 0.9555 & 0.9139 \\
+ToN-IoT->CIC2018 & full\_49\_src\_scale & LGB-C & 0.0102 & 0.1768 & 0.9066 & 0.7666 \\
+ToN-IoT->CIC2018 & full\_49\_src\_scale & RAE-C & 0.0102 & 0.0887 & 0.7710 & 0.5213 \\
+ToN-IoT->CIC2018 & full\_49\_src\_scale & ConOS-IDS & 0.0096 & 0.0914 & 0.7972 & 0.5615 \\
+ToN-IoT->CIC2018 & behav\_37\_src\_scale & LGB-C & 0.0106 & 0.0137 & 0.8636 & 0.7655 \\
+ToN-IoT->CIC2018 & behav\_37\_src\_scale & RAE-C & 0.0102 & 0.0920 & 0.7755 & 0.5381 \\
+ToN-IoT->CIC2018 & behav\_37\_src\_scale & ConOS-IDS & 0.0102 & 0.0902 & 0.7892 & 0.5818 \\
+ToN-IoT->CIC2018 & behav\_37\_benign\_align & LGB-C & 0.0075 & 0.1059 & 0.8325 & 0.6494 \\
+ToN-IoT->CIC2018 & behav\_37\_benign\_align & RAE-C & 0.0111 & 0.1028 & 0.7625 & 0.4858 \\
+ToN-IoT->CIC2018 & behav\_37\_benign\_align & ConOS-IDS & 0.0107 & 0.1036 & 0.7975 & 0.5577 \\
+CIC2018->ToN-IoT & behav\_37\_benign\_align\_OR & ConOS-OR & 0.0086 & 0.4946 & 0.9491 & 0.8996 \\
+ToN-IoT->CIC2018 & behav\_37\_benign\_align\_OR & ConOS-OR & 0.0110 & 0.1213 & 0.8076 & 0.5581 \\
+\bottomrule\end{tabular}\end{table*}

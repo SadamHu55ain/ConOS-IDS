@@ -1,0 +1,613 @@
+{
+  "sensitivity": [
+    {
+      "attack": "scanning",
+      "w_r": 0.2,
+      "gamma": 0.5,
+      "fpr": 0.008775,
+      "uadr": 0.19572,
+      "pr_auc": 0.9821695539937775
+    },
+    {
+      "attack": "scanning",
+      "w_r": 0.2,
+      "gamma": 1.0,
+      "fpr": 0.008775,
+      "uadr": 0.19642,
+      "pr_auc": 0.9830554353815706
+    },
+    {
+      "attack": "scanning",
+      "w_r": 0.2,
+      "gamma": 2.0,
+      "fpr": 0.008775,
+      "uadr": 0.19766,
+      "pr_auc": 0.9833782608182285
+    },
+    {
+      "attack": "scanning",
+      "w_r": 0.2,
+      "gamma": 4.0,
+      "fpr": 0.00885,
+      "uadr": 0.19906,
+      "pr_auc": 0.9833700363726634
+    },
+    {
+      "attack": "scanning",
+      "w_r": 0.2,
+      "gamma": 8.0,
+      "fpr": 0.0088,
+      "uadr": 0.20012,
+      "pr_auc": 0.9833224804374209
+    },
+    {
+      "attack": "scanning",
+      "w_r": 0.5,
+      "gamma": 0.5,
+      "fpr": 0.008825,
+      "uadr": 0.19592,
+      "pr_auc": 0.9835460348150282
+    },
+    {
+      "attack": "scanning",
+      "w_r": 0.5,
+      "gamma": 1.0,
+      "fpr": 0.0089,
+      "uadr": 0.19644,
+      "pr_auc": 0.9844592217795485
+    },
+    {
+      "attack": "scanning",
+      "w_r": 0.5,
+      "gamma": 2.0,
+      "fpr": 0.008925,
+      "uadr": 0.19774,
+      "pr_auc": 0.9845498924543447
+    },
+    {
+      "attack": "scanning",
+      "w_r": 0.5,
+      "gamma": 4.0,
+      "fpr": 0.00895,
+      "uadr": 0.19936,
+      "pr_auc": 0.9845483945578389
+    },
+    {
+      "attack": "scanning",
+      "w_r": 0.5,
+      "gamma": 8.0,
+      "fpr": 0.008525,
+      "uadr": 0.20044,
+      "pr_auc": 0.9844750794796154
+    },
+    {
+      "attack": "scanning",
+      "w_r": 0.8,
+      "gamma": 0.5,
+      "fpr": 0.008825,
+      "uadr": 0.19604,
+      "pr_auc": 0.984010704929072
+    },
+    {
+      "attack": "scanning",
+      "w_r": 0.8,
+      "gamma": 1.0,
+      "fpr": 0.009,
+      "uadr": 0.19656,
+      "pr_auc": 0.9848194177347437
+    },
+    {
+      "attack": "scanning",
+      "w_r": 0.8,
+      "gamma": 2.0,
+      "fpr": 0.008875,
+      "uadr": 0.19804,
+      "pr_auc": 0.9848665090775636
+    },
+    {
+      "attack": "scanning",
+      "w_r": 0.8,
+      "gamma": 4.0,
+      "fpr": 0.00885,
+      "uadr": 0.1996,
+      "pr_auc": 0.9848595994204606
+    },
+    {
+      "attack": "scanning",
+      "w_r": 0.8,
+      "gamma": 8.0,
+      "fpr": 0.00865,
+      "uadr": 0.20066,
+      "pr_auc": 0.9847943297009788
+    },
+    {
+      "attack": "dos",
+      "w_r": 0.2,
+      "gamma": 0.5,
+      "fpr": 0.00895,
+      "uadr": 0.97938,
+      "pr_auc": 0.9980376861259129
+    },
+    {
+      "attack": "dos",
+      "w_r": 0.2,
+      "gamma": 1.0,
+      "fpr": 0.00885,
+      "uadr": 0.99176,
+      "pr_auc": 0.9989853125680216
+    },
+    {
+      "attack": "dos",
+      "w_r": 0.2,
+      "gamma": 2.0,
+      "fpr": 0.0086,
+      "uadr": 0.99762,
+      "pr_auc": 0.9992582793192065
+    },
+    {
+      "attack": "dos",
+      "w_r": 0.2,
+      "gamma": 4.0,
+      "fpr": 0.009,
+      "uadr": 0.99878,
+      "pr_auc": 0.9993755489042818
+    },
+    {
+      "attack": "dos",
+      "w_r": 0.2,
+      "gamma": 8.0,
+      "fpr": 0.009375,
+      "uadr": 0.99848,
+      "pr_auc": 0.9994733566239332
+    },
+    {
+      "attack": "dos",
+      "w_r": 0.5,
+      "gamma": 0.5,
+      "fpr": 0.008925,
+      "uadr": 0.9865,
+      "pr_auc": 0.9982835597865446
+    },
+    {
+      "attack": "dos",
+      "w_r": 0.5,
+      "gamma": 1.0,
+      "fpr": 0.0088,
+      "uadr": 0.99342,
+      "pr_auc": 0.9990727627433891
+    },
+    {
+      "attack": "dos",
+      "w_r": 0.5,
+      "gamma": 2.0,
+      "fpr": 0.0087,
+      "uadr": 0.99852,
+      "pr_auc": 0.9992615357582219
+    },
+    {
+      "attack": "dos",
+      "w_r": 0.5,
+      "gamma": 4.0,
+      "fpr": 0.00865,
+      "uadr": 0.99878,
+      "pr_auc": 0.9993629937274271
+    },
+    {
+      "attack": "dos",
+      "w_r": 0.5,
+      "gamma": 8.0,
+      "fpr": 0.0095,
+      "uadr": 0.99844,
+      "pr_auc": 0.9994590223615117
+    },
+    {
+      "attack": "dos",
+      "w_r": 0.8,
+      "gamma": 0.5,
+      "fpr": 0.0089,
+      "uadr": 0.988,
+      "pr_auc": 0.9984010131362373
+    },
+    {
+      "attack": "dos",
+      "w_r": 0.8,
+      "gamma": 1.0,
+      "fpr": 0.00865,
+      "uadr": 0.99306,
+      "pr_auc": 0.999098055492232
+    },
+    {
+      "attack": "dos",
+      "w_r": 0.8,
+      "gamma": 2.0,
+      "fpr": 0.008475,
+      "uadr": 0.99854,
+      "pr_auc": 0.9992616991556776
+    },
+    {
+      "attack": "dos",
+      "w_r": 0.8,
+      "gamma": 4.0,
+      "fpr": 0.008675,
+      "uadr": 0.99874,
+      "pr_auc": 0.9993540710046007
+    },
+    {
+      "attack": "dos",
+      "w_r": 0.8,
+      "gamma": 8.0,
+      "fpr": 0.009475,
+      "uadr": 0.99836,
+      "pr_auc": 0.9994469095163349
+    },
+    {
+      "attack": "Backdoor",
+      "w_r": 0.2,
+      "gamma": 0.5,
+      "fpr": 0.0088,
+      "uadr": 0.96288,
+      "pr_auc": 0.9977842176556924
+    },
+    {
+      "attack": "Backdoor",
+      "w_r": 0.2,
+      "gamma": 1.0,
+      "fpr": 0.0085,
+      "uadr": 0.96312,
+      "pr_auc": 0.9986568907028595
+    },
+    {
+      "attack": "Backdoor",
+      "w_r": 0.2,
+      "gamma": 2.0,
+      "fpr": 0.0086,
+      "uadr": 0.97168,
+      "pr_auc": 0.9991493052557692
+    },
+    {
+      "attack": "Backdoor",
+      "w_r": 0.2,
+      "gamma": 4.0,
+      "fpr": 0.0099,
+      "uadr": 0.98184,
+      "pr_auc": 0.9993482036742851
+    },
+    {
+      "attack": "Backdoor",
+      "w_r": 0.2,
+      "gamma": 8.0,
+      "fpr": 0.009675,
+      "uadr": 0.99936,
+      "pr_auc": 0.999459218780947
+    },
+    {
+      "attack": "Backdoor",
+      "w_r": 0.5,
+      "gamma": 0.5,
+      "fpr": 0.008775,
+      "uadr": 0.96288,
+      "pr_auc": 0.9979198105621077
+    },
+    {
+      "attack": "Backdoor",
+      "w_r": 0.5,
+      "gamma": 1.0,
+      "fpr": 0.008525,
+      "uadr": 0.96312,
+      "pr_auc": 0.9987464117570982
+    },
+    {
+      "attack": "Backdoor",
+      "w_r": 0.5,
+      "gamma": 2.0,
+      "fpr": 0.008625,
+      "uadr": 0.97172,
+      "pr_auc": 0.999166273698726
+    },
+    {
+      "attack": "Backdoor",
+      "w_r": 0.5,
+      "gamma": 4.0,
+      "fpr": 0.009525,
+      "uadr": 0.98184,
+      "pr_auc": 0.9993421100452541
+    },
+    {
+      "attack": "Backdoor",
+      "w_r": 0.5,
+      "gamma": 8.0,
+      "fpr": 0.0096,
+      "uadr": 0.99936,
+      "pr_auc": 0.9994427245229043
+    },
+    {
+      "attack": "Backdoor",
+      "w_r": 0.8,
+      "gamma": 0.5,
+      "fpr": 0.00865,
+      "uadr": 0.96292,
+      "pr_auc": 0.9980096738842146
+    },
+    {
+      "attack": "Backdoor",
+      "w_r": 0.8,
+      "gamma": 1.0,
+      "fpr": 0.008625,
+      "uadr": 0.96312,
+      "pr_auc": 0.9987928216901854
+    },
+    {
+      "attack": "Backdoor",
+      "w_r": 0.8,
+      "gamma": 2.0,
+      "fpr": 0.008875,
+      "uadr": 0.97172,
+      "pr_auc": 0.9991784124221025
+    },
+    {
+      "attack": "Backdoor",
+      "w_r": 0.8,
+      "gamma": 4.0,
+      "fpr": 0.0093,
+      "uadr": 0.99936,
+      "pr_auc": 0.9993393163761216
+    },
+    {
+      "attack": "Backdoor",
+      "w_r": 0.8,
+      "gamma": 8.0,
+      "fpr": 0.00955,
+      "uadr": 0.99944,
+      "pr_auc": 0.9994332604890137
+    },
+    {
+      "attack": "ransomware",
+      "w_r": 0.2,
+      "gamma": 0.5,
+      "fpr": 0.008725,
+      "uadr": 0.979350289599597,
+      "pr_auc": 0.996348290576677
+    },
+    {
+      "attack": "ransomware",
+      "w_r": 0.2,
+      "gamma": 1.0,
+      "fpr": 0.0084,
+      "uadr": 0.9994963485268195,
+      "pr_auc": 0.9978756523624905
+    },
+    {
+      "attack": "ransomware",
+      "w_r": 0.2,
+      "gamma": 2.0,
+      "fpr": 0.008975,
+      "uadr": 0.9906824477461597,
+      "pr_auc": 0.9984305537347662
+    },
+    {
+      "attack": "ransomware",
+      "w_r": 0.2,
+      "gamma": 4.0,
+      "fpr": 0.0087,
+      "uadr": 0.9788466381264165,
+      "pr_auc": 0.998643010397442
+    },
+    {
+      "attack": "ransomware",
+      "w_r": 0.2,
+      "gamma": 8.0,
+      "fpr": 0.0094,
+      "uadr": 0.9760765550239234,
+      "pr_auc": 0.9988658035166992
+    },
+    {
+      "attack": "ransomware",
+      "w_r": 0.5,
+      "gamma": 0.5,
+      "fpr": 0.008675,
+      "uadr": 0.9806094182825484,
+      "pr_auc": 0.9966647609512818
+    },
+    {
+      "attack": "ransomware",
+      "w_r": 0.5,
+      "gamma": 1.0,
+      "fpr": 0.0084,
+      "uadr": 0.9904306220095693,
+      "pr_auc": 0.9981491263639924
+    },
+    {
+      "attack": "ransomware",
+      "w_r": 0.5,
+      "gamma": 2.0,
+      "fpr": 0.0088,
+      "uadr": 0.9904306220095693,
+      "pr_auc": 0.9984207209429403
+    },
+    {
+      "attack": "ransomware",
+      "w_r": 0.5,
+      "gamma": 4.0,
+      "fpr": 0.00935,
+      "uadr": 0.9780911609166457,
+      "pr_auc": 0.9986205059863632
+    },
+    {
+      "attack": "ransomware",
+      "w_r": 0.5,
+      "gamma": 8.0,
+      "fpr": 0.009725,
+      "uadr": 0.9760765550239234,
+      "pr_auc": 0.998844794102477
+    },
+    {
+      "attack": "ransomware",
+      "w_r": 0.8,
+      "gamma": 0.5,
+      "fpr": 0.008575,
+      "uadr": 0.9929488793754722,
+      "pr_auc": 0.9968505900324213
+    },
+    {
+      "attack": "ransomware",
+      "w_r": 0.8,
+      "gamma": 1.0,
+      "fpr": 0.008475,
+      "uadr": 0.9904306220095693,
+      "pr_auc": 0.9981936236778772
+    },
+    {
+      "attack": "ransomware",
+      "w_r": 0.8,
+      "gamma": 2.0,
+      "fpr": 0.00875,
+      "uadr": 0.981113069755729,
+      "pr_auc": 0.9984151717034508
+    },
+    {
+      "attack": "ransomware",
+      "w_r": 0.8,
+      "gamma": 4.0,
+      "fpr": 0.00935,
+      "uadr": 0.9778393351800554,
+      "pr_auc": 0.9986066656825303
+    },
+    {
+      "attack": "ransomware",
+      "w_r": 0.8,
+      "gamma": 8.0,
+      "fpr": 0.0096,
+      "uadr": 0.9758247292873332,
+      "pr_auc": 0.9988267846686988
+    }
+  ],
+  "adversarial": [
+    {
+      "attack": "scanning",
+      "eps": 0.0,
+      "lgb_uadr": 0.20454,
+      "conos_uadr": 0.19644,
+      "conos_fpr": 0.0089
+    },
+    {
+      "attack": "scanning",
+      "eps": 0.05,
+      "lgb_uadr": 0.20628,
+      "conos_uadr": 0.1983,
+      "conos_fpr": 0.0089
+    },
+    {
+      "attack": "scanning",
+      "eps": 0.1,
+      "lgb_uadr": 0.20702,
+      "conos_uadr": 0.19902,
+      "conos_fpr": 0.0089
+    },
+    {
+      "attack": "scanning",
+      "eps": 0.25,
+      "lgb_uadr": 0.20814,
+      "conos_uadr": 0.19964,
+      "conos_fpr": 0.0089
+    },
+    {
+      "attack": "dos",
+      "eps": 0.0,
+      "lgb_uadr": 0.99784,
+      "conos_uadr": 0.99342,
+      "conos_fpr": 0.0088
+    },
+    {
+      "attack": "dos",
+      "eps": 0.05,
+      "lgb_uadr": 0.99788,
+      "conos_uadr": 0.99416,
+      "conos_fpr": 0.0088
+    },
+    {
+      "attack": "dos",
+      "eps": 0.1,
+      "lgb_uadr": 0.99806,
+      "conos_uadr": 0.99526,
+      "conos_fpr": 0.0088
+    },
+    {
+      "attack": "dos",
+      "eps": 0.25,
+      "lgb_uadr": 0.99846,
+      "conos_uadr": 0.99714,
+      "conos_fpr": 0.0088
+    },
+    {
+      "attack": "Backdoor",
+      "eps": 0.0,
+      "lgb_uadr": 0.99956,
+      "conos_uadr": 0.96312,
+      "conos_fpr": 0.008525
+    },
+    {
+      "attack": "Backdoor",
+      "eps": 0.05,
+      "lgb_uadr": 0.99956,
+      "conos_uadr": 0.96312,
+      "conos_fpr": 0.008525
+    },
+    {
+      "attack": "Backdoor",
+      "eps": 0.1,
+      "lgb_uadr": 0.99964,
+      "conos_uadr": 0.96312,
+      "conos_fpr": 0.008525
+    },
+    {
+      "attack": "Backdoor",
+      "eps": 0.25,
+      "lgb_uadr": 0.99986,
+      "conos_uadr": 0.96518,
+      "conos_fpr": 0.008525
+    },
+    {
+      "attack": "ransomware",
+      "eps": 0.0,
+      "lgb_uadr": 0.9758247292873332,
+      "conos_uadr": 0.9904306220095693,
+      "conos_fpr": 0.0084
+    },
+    {
+      "attack": "ransomware",
+      "eps": 0.05,
+      "lgb_uadr": 0.9758247292873332,
+      "conos_uadr": 0.9906824477461597,
+      "conos_fpr": 0.0084
+    },
+    {
+      "attack": "ransomware",
+      "eps": 0.1,
+      "lgb_uadr": 0.9758247292873332,
+      "conos_uadr": 0.9906824477461597,
+      "conos_fpr": 0.0084
+    },
+    {
+      "attack": "ransomware",
+      "eps": 0.25,
+      "lgb_uadr": 0.9758247292873332,
+      "conos_uadr": 0.9904306220095693,
+      "conos_fpr": 0.0084
+    }
+  ],
+  "perturb_cols": [
+    "FLOW_DURATION_MILLISECONDS",
+    "DURATION_IN",
+    "DURATION_OUT",
+    "IN_BYTES",
+    "OUT_BYTES",
+    "SRC_TO_DST_IAT_MIN",
+    "SRC_TO_DST_IAT_MAX",
+    "SRC_TO_DST_IAT_AVG",
+    "SRC_TO_DST_IAT_STDDEV",
+    "DST_TO_SRC_IAT_MIN",
+    "DST_TO_SRC_IAT_MAX",
+    "DST_TO_SRC_IAT_AVG",
+    "DST_TO_SRC_IAT_STDDEV"
+  ]
+}

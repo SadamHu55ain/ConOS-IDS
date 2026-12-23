@@ -1,0 +1,50 @@
+{
+  "dataset": "NF-ToN-IoT-v3",
+  "alpha": 0.01,
+  "results": [
+    {
+      "held_out": "scanning",
+      "n_unseen": 50000,
+      "conos_fpr": 0.00885,
+      "conos_uadr": 0.19674,
+      "lgb_only_uadr": 0.19068,
+      "conos_pr_auc": 0.9858419665421765,
+      "conos_auroc": 0.9615352267248231,
+      "lgb_known_f1": 0.999516253869969,
+      "total_lat_us": 2.6086628822519358
+    },
+    {
+      "held_out": "dos",
+      "n_unseen": 50000,
+      "conos_fpr": 0.009075,
+      "conos_uadr": 0.9981,
+      "lgb_only_uadr": 0.9351,
+      "conos_pr_auc": 0.9990413332160878,
+      "conos_auroc": 0.9969827820164827,
+      "lgb_known_f1": 0.9937112015170916,
+      "total_lat_us": 3.1993455903844166
+    },
+    {
+      "held_out": "injection",
+      "n_unseen": 50000,
+      "conos_fpr": 0.0086,
+      "conos_uadr": 1.0,
+      "lgb_only_uadr": 0.99988,
+      "conos_pr_auc": 0.9990077489749959,
+      "conos_auroc": 0.9968677647615563,
+      "lgb_known_f1": 0.9934860809540785,
+      "total_lat_us": 3.35677554420935
+    },
+    {
+      "held_out": "ddos",
+      "n_unseen": 50000,
+      "conos_fpr": 0.008575,
+      "conos_uadr": 0.99806,
+      "lgb_only_uadr": 0.9979,
+      "conos_pr_auc": 0.9988180234976485,
+      "conos_auroc": 0.99659004549229,
+      "lgb_known_f1": 0.9935105443527152,
+      "total_lat_us": 3.4512005764452214
+    }
+  ]
+}
